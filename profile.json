@@ -1,0 +1,286 @@
+{
+ "name": "Rishabh Patel",
+ "headline": "Game Programmer — Gameplay & Tools (Unreal / UEFN Verse)",
+ "location": "Mumbai, India",
+ "availability": "Available immediately; open to remote and relocation",
+ "contact": {
+  "email": "prishabh625@gmail.com",
+  "linkedin": "https://linkedin.com/in/rishi8827",
+  "github": "https://github.com/pishabh625",
+  "portfolio": "https://rp.thegenzeeintent.dev",
+  "artstation": "https://www.artstation.com/gemxd"
+ },
+ "summary": "Verse/UEFN gameplay programmer at Visceral Technologies (Jan 2025–present), 4 shipped Fortnite experiences. Unreal Engine Blueprints background (multiplayer board game, vehicle racing prototype), now growing into Unreal C++ with C++ DSA practice and vector-math fundamentals. Built an AI-assisted Python tool that auto-optimizes UEFN textures at launch. Targeting gameplay, engine-tools and in-engine tools programming roles.",
+ "skills": [
+  {
+   "name": "Verse",
+   "level": "Expert",
+   "group": "Programming"
+  },
+  {
+   "name": "UEFN",
+   "level": "Expert",
+   "group": "Engines & Tools"
+  },
+  {
+   "name": "Unreal Engine",
+   "level": "Intermediate",
+   "group": "Engines & Tools"
+  },
+  {
+   "name": "Blueprints",
+   "level": "Intermediate",
+   "group": "Programming"
+  },
+  {
+   "name": "Unreal C++",
+   "level": "Beginner",
+   "group": "Programming"
+  },
+  {
+   "name": "C++ (DSA)",
+   "level": "Intermediate",
+   "group": "Programming"
+  },
+  {
+   "name": "Python (AI-assisted tooling)",
+   "level": "Beginner",
+   "group": "Programming"
+  },
+  {
+   "name": "Dart / Flutter",
+   "level": "Intermediate",
+   "group": "Programming"
+  },
+  {
+   "name": "Git / GitHub",
+   "level": "Advanced",
+   "group": "Engines & Tools"
+  },
+  {
+   "name": "Blender",
+   "level": "Fundamental",
+   "group": "Engines & Tools"
+  },
+  {
+   "name": "Sequencer (cinematics)",
+   "level": "Fundamental",
+   "group": "Engines & Tools"
+  }
+ ],
+ "experience": [
+  {
+   "title": "Verse Programmer",
+   "company": "Visceral Technologies PVT LTD",
+   "location": "Mumbai, India",
+   "dates": "Jan 2025 – Present",
+   "tech": [
+    "Verse",
+    "UEFN",
+    "Python"
+   ],
+   "bullets": [
+    "Developed gameplay mechanics for Horror Doors in Verse.",
+    "Building Go Up For Gronks — timed events, selling logic and Gronk placement logic.",
+    "Built an AI-assisted Python tool (agentic workflow) that auto-optimizes textures when UEFN launches, replacing manual checks."
+   ]
+  },
+  {
+   "title": "UEFN Verse Programmer",
+   "company": "A Plus Associates LLP",
+   "location": "Tiruvannamalai, India",
+   "dates": "Feb 2024 – Dec 2024",
+   "tech": [
+    "Verse",
+    "UEFN"
+   ],
+   "bullets": [
+    "Created Business City Tycoon — business simulation with property management and an in-game economy.",
+    "Built resource-management and economy systems; iterated on features from team feedback."
+   ]
+  },
+  {
+   "title": "Unreal Engine Intern",
+   "company": "A Plus Associates LLP",
+   "location": "Tiruvannamalai, India",
+   "dates": "Mar 2023 – Aug 2023",
+   "tech": [
+    "Unreal Engine",
+    "Blueprints"
+   ],
+   "bullets": [
+    "Developed Roll&Kill — 3D 1v1 multiplayer board game on a 5×5 board.",
+    "Built Blueprint-based player interaction systems."
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "name": "Go Up For Gronks",
+   "status": "In development",
+   "tech": [
+    "UEFN",
+    "Verse",
+    "Python"
+   ],
+   "description": "Timed events, selling logic, Gronk placement; plus AI-assisted texture auto-optimizer for UEFN.",
+   "links": {
+    "fortnite": "https://www.fortnite.com/@playpalrealms/6902-4316-6690"
+   }
+  },
+  {
+   "name": "Skate Trickz Escape",
+   "tech": [
+    "UEFN",
+    "Verse",
+    "Roblox",
+    "AI-assisted (Claude)"
+   ],
+   "description": "Ported a Roblox game to Fortnite (UEFN/Verse), using Claude to speed up translating its gameplay to Verse.",
+   "links": {
+    "fortnite": "https://fortnite.gg/island/2586-5018-3251"
+   }
+  },
+  {
+   "name": "YouTube Tycoon [Gamer Edition]",
+   "tech": [
+    "UEFN",
+    "Verse",
+    "Scene Graph",
+    "AI-assisted (Claude)"
+   ],
+   "description": "Content-creator tycoon — built gameplay mechanics by hand and with Claude, using UEFN's new Scene Graph system.",
+   "links": {
+    "youtube": "https://youtu.be/LmSY0nyKYaU",
+    "fortnite": "https://fortnite.gg/island/5872-1683-6309"
+   }
+  },
+  {
+   "name": "Horror Doors",
+   "tech": [
+    "UEFN",
+    "Verse"
+   ],
+   "description": "Horror experience — navigate mysterious doors while evading entities.",
+   "links": {
+    "youtube": "https://youtu.be/DD2WecP47dg"
+   }
+  },
+  {
+   "name": "Business City Tycoon",
+   "tech": [
+    "UEFN",
+    "Verse"
+   ],
+   "description": "Business simulation with property management, economy and resource systems.",
+   "links": {
+    "youtube": "https://www.youtube.com/live/HSUJSkYp_yU",
+    "fortnite": "https://www.fortnite.com/@abc_games/2988-6445-6712"
+   }
+  },
+  {
+   "name": "Roll&Kill",
+   "tech": [
+    "Unreal Engine",
+    "Blueprints"
+   ],
+   "description": "3D multiplayer 1v1 fighting board game on a 5×5 board.",
+   "links": {
+    "youtube": "https://youtu.be/gpSlpr4Niwk",
+    "github": "https://github.com/pishabh625/RollAndKill"
+   }
+  },
+  {
+   "name": "Racing Game",
+   "tech": [
+    "Unreal Engine",
+    "Blueprints"
+   ],
+   "description": "Racing prototype with vehicle physics and dynamic tracks.",
+   "links": {
+    "youtube": "https://youtu.be/i6QSdXQslwQ"
+   }
+  },
+  {
+   "name": "Null Out",
+   "tech": [
+    "Unreal Engine",
+    "C++"
+   ],
+   "description": "Experimental UE5 C++ gameplay prototype.",
+   "links": {
+    "youtube": [
+     "https://youtu.be/wS1lsuQgSno",
+     "https://youtu.be/ffDXb5WtDow"
+    ]
+   }
+  },
+  {
+   "name": "REditorLiveBus",
+   "tech": [
+    "Unreal Engine",
+    "C++",
+    "Editor Tools"
+   ],
+   "description": "In-editor live bus system that syncs properties between different objects.",
+   "links": {}
+  },
+  {
+   "name": "MediLence",
+   "tech": [
+    "Flutter",
+    "Dart",
+    "AI"
+   ],
+   "description": "Medicine identifier — camera + AI, 10+ Indian languages, voice search. 100+ downloads.",
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.thegenzee.medilence"
+   }
+  },
+  {
+   "name": "Quick Scanner",
+   "tech": [
+    "Flutter",
+    "Dart"
+   ],
+   "description": "Ad-free QR/barcode scanner with batch mode and history. 1K+ downloads, 4.9★.",
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.GenZ.QuickScanner"
+   }
+  },
+  {
+   "name": "Cinematic Project",
+   "tech": [
+    "Unreal Engine",
+    "Sequencer"
+   ],
+   "description": "Cinematography exploration — camera work and visual storytelling with Sequencer.",
+   "links": {
+    "youtube": "https://youtu.be/dbvrbreKxKE"
+   }
+  }
+ ],
+ "unassigned_links": {},
+ "education": [
+  {
+   "degree": "B.Tech in CS & IT",
+   "school": "Acropolis Institute",
+   "Indore": null,
+   "detail": "GPA 8.3/10"
+  }
+ ],
+ "extras": [
+  "Competitive programming in C++ — GFG, CodeChef, LeetCode (leetcode.com/u/gemxd)",
+  "Publication — Raksha Sutra, International Journal of Research Publication"
+ ],
+ "application_defaults": {
+  "phone": "+918827657215",
+  "phone_country_code": "+91",
+  "phone_national": "8827657215",
+  "work_authorization": "Indian citizen; requires visa sponsorship to work onsite outside India",
+  "willing_to_relocate": "Yes",
+  "notice_period": "Immediate",
+  "expected_salary": "Negotiable — open to the studio's standard range for the level",
+  "pronouns": ""
+ }
+}
