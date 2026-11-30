@@ -53,6 +53,16 @@
    "group": "Programming"
   },
   {
+   "name": "Rust",
+   "level": "Beginner",
+   "group": "Programming"
+  },
+  {
+   "name": "Kotlin (Android)",
+   "level": "Beginner",
+   "group": "Programming"
+  },
+  {
    "name": "Git / GitHub",
    "level": "Advanced",
    "group": "Engines & Tools"
@@ -179,6 +189,15 @@
    }
   },
   {
+   "name": "Roll&Kill Duel",
+   "tech": [
+    "Unreal Engine",
+    "Android"
+   ],
+   "description": "Duel-first mobile dice board game built in UE 5.8 for Android (private repo).",
+   "links": {}
+  },
+  {
    "name": "Roll&Kill",
    "tech": [
     "Unreal Engine",
@@ -247,6 +266,17 @@
    "links": {
     "play": "https://play.google.com/store/apps/details?id=com.GenZ.QuickScanner"
    }
+  },
+  {
+   "name": "ObsidianRoll",
+   "tech": [
+    "Rust",
+    "Kotlin",
+    "Jetpack Compose",
+    "UniFFI"
+   ],
+   "description": "Zero-knowledge encrypted Android gallery — Rust core (Argon2id, AES-256-GCM, SQLite + FTS5) exposed to Kotlin via UniFFI; stores encrypted chunks in the user's own Telegram storage (private repo).",
+   "links": {}
   },
   {
    "name": "Cinematic Project",
