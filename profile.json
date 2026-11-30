@@ -54,7 +54,7 @@
   },
   {
    "name": "Rust",
-   "level": "Beginner",
+   "level": "Intermediate",
    "group": "Programming"
   },
   {
@@ -189,15 +189,6 @@
    }
   },
   {
-   "name": "Roll&Kill Duel",
-   "tech": [
-    "Unreal Engine",
-    "Android"
-   ],
-   "description": "Duel-first mobile dice board game built in UE 5.8 for Android (private repo).",
-   "links": {}
-  },
-  {
    "name": "Roll&Kill",
    "tech": [
     "Unreal Engine",
@@ -245,6 +236,26 @@
    "links": {}
   },
   {
+   "name": "Ae Popat",
+   "tech": [
+    "C#"
+   ],
+   "description": "Private C# game project.",
+   "links": {}
+  },
+  {
+   "name": "ObsidianRoll",
+   "tech": [
+    "Rust",
+    "Kotlin",
+    "Jetpack Compose",
+    "UniFFI",
+    "SQLite"
+   ],
+   "description": "Zero-knowledge encrypted Android gallery — Rust core (Argon2id key derivation, AES-256-GCM segmented encryption, SQLite + FTS5 index) exposed to Kotlin via UniFFI; stores client-side-encrypted chunks in the user's own Telegram storage.",
+   "links": {}
+  },
+  {
    "name": "MediLence",
    "tech": [
     "Flutter",
@@ -266,17 +277,6 @@
    "links": {
     "play": "https://play.google.com/store/apps/details?id=com.GenZ.QuickScanner"
    }
-  },
-  {
-   "name": "ObsidianRoll",
-   "tech": [
-    "Rust",
-    "Kotlin",
-    "Jetpack Compose",
-    "UniFFI"
-   ],
-   "description": "Zero-knowledge encrypted Android gallery — Rust core (Argon2id, AES-256-GCM, SQLite + FTS5) exposed to Kotlin via UniFFI; stores encrypted chunks in the user's own Telegram storage (private repo).",
-   "links": {}
   },
   {
    "name": "Cinematic Project",
@@ -305,8 +305,6 @@
  ],
  "application_defaults": {
   "phone": "+918827657215",
-  "phone_country_code": "+91",
-  "phone_national": "8827657215",
   "work_authorization": "Indian citizen; requires visa sponsorship to work onsite outside India",
   "willing_to_relocate": "Yes",
   "notice_period": "Immediate",
