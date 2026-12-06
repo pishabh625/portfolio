@@ -127,7 +127,6 @@
  "projects": [
   {
    "name": "Go Up For Gronks",
-   "status": "In development",
    "tech": [
     "UEFN",
     "Verse",
@@ -140,6 +139,8 @@
   },
   {
    "name": "Skate Trickz Escape",
+   "status": "Live — running live ops",
+   "image": "media/skate-trickz-escape.webp",
    "tech": [
     "UEFN",
     "Verse",
