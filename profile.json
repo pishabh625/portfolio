@@ -148,7 +148,7 @@
    ],
    "description": "Ported a Roblox game to Fortnite (UEFN/Verse), using Claude to speed up translating its gameplay to Verse.",
    "links": {
-    "fortnite": "https://fortnite.gg/island/2586-5018-3251"
+    "fortnite": "https://www.fortnite.com/@playpalrealms/2586-5018-3251"
    }
   },
   {
@@ -245,6 +245,7 @@
   },
   {
    "name": "ObsidianRoll",
+   "status": "Google Play closed beta",
    "tech": [
     "Rust",
     "Kotlin",
@@ -253,6 +254,36 @@
     "SQLite"
    ],
    "description": "Zero-knowledge encrypted Android gallery — Rust core (Argon2id key derivation, AES-256-GCM segmented encryption, SQLite + FTS5 index) exposed to Kotlin via UniFFI; stores client-side-encrypted chunks in the user's own Telegram storage.",
+   "links": {
+    "video": "https://youtu.be/3lzqCgXp_gA",
+    "play": "https://play.google.com/store/apps/details?id=com.gemxd.obsidianroll",
+    "docs": "https://pishabh625.github.io/obsidian-roll-docs/"
+   }
+  },
+  {
+   "name": "TV Hotspot Pro",
+   "status": "Released",
+   "tech": [
+    "Android",
+    "Kotlin",
+    "Wi-Fi Direct",
+    "Proxy"
+   ],
+   "description": "Paid Android TV + phone hotspot app that shares a device's internet connection over Wi-Fi Direct with a built-in proxy, no root needed.",
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.gemxd.hotspotpro",
+    "docs": "https://pishabh625.github.io/hotspotpro-legal/"
+   }
+  },
+  {
+   "name": "ProParent",
+   "status": "In development",
+   "tech": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose"
+   ],
+   "description": "Parental-control and digital-wellbeing Android app (screen-time and app limits) built with Jetpack Compose.",
    "links": {}
   },
   {
