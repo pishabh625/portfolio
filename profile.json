@@ -208,7 +208,18 @@
     "C++",
     "Editor Tools"
    ],
-   "description": "In-editor live bus system that syncs properties between different objects.",
+   "description": "In-editor live bus system that syncs properties between different objects (private repo).",
+   "links": {}
+  },
+  {
+   "name": "Still Life",
+   "status": "Pre-production (design only)",
+   "tech": [
+    "Unreal Engine",
+    "C++",
+    "Game Design"
+   ],
+   "description": "Design and production bible for a 4v1 social horror game planned in UE5 C++ (player-hosted, LAN/online, bot fill). Design documentation only so far; no game build yet (private repo).",
    "links": {}
   },
   {
