@@ -197,6 +197,7 @@
     "Editor Tools"
    ],
    "description": "Unreal Engine 5 editor plugin that makes the Details Transform fields do arithmetic per object — type +, -, *, / or % and each selected actor's own value is updated, even when values differ.",
+   "image": "media/transformmath-before-after.svg",
    "links": {
     "github": "https://github.com/pishabh625/TransformMath"
    }
