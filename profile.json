@@ -1,7 +1,7 @@
 {
  "name": "Rishabh Patel",
  "headline": "Game Programmer — Gameplay & Tools (Unreal / UEFN Verse)",
- "location": "Mumbai, India",
+ "location": "Indore, India",
  "availability": "Available immediately; open to remote and relocation",
  "contact": {
   "email": "prishabh625@gmail.com",
@@ -10,7 +10,7 @@
   "portfolio": "https://rp.thegenzeeintent.dev",
   "artstation": "https://www.artstation.com/gemxd"
  },
- "summary": "Verse/UEFN gameplay programmer at Visceral Technologies (Jan 2025–present), 4 shipped Fortnite experiences. Unreal Engine Blueprints background (multiplayer board game, vehicle racing prototype), now growing into Unreal C++ with C++ DSA practice and vector-math fundamentals. Built an AI-assisted Python tool that auto-optimizes UEFN textures at launch. Targeting gameplay, engine-tools and in-engine tools programming roles.",
+ "summary": "Verse/UEFN gameplay programmer at Visceral Technologies (Jan 2025–present), 4 shipped Fortnite experiences. Unreal Engine Blueprints background (multiplayer board game, vehicle racing prototype), now growing into Unreal C++ with C++ DSA practice and vector-math fundamentals, including Unreal editor plugins (TransformMath, REditorLiveBus). Built an AI-assisted Python tool that auto-optimizes UEFN textures at launch. Targeting gameplay, engine-tools and in-engine tools programming roles.",
  "skills": [
   {
    "name": "Verse",
@@ -190,6 +190,28 @@
    }
   },
   {
+   "name": "TransformMath",
+   "tech": [
+    "Unreal Engine",
+    "C++",
+    "Editor Tools"
+   ],
+   "description": "Unreal Engine 5 editor plugin that makes the Details Transform fields do arithmetic per object — type +, -, *, / or % and each selected actor's own value is updated, even when values differ.",
+   "links": {
+    "github": "https://github.com/pishabh625/TransformMath"
+   }
+  },
+  {
+   "name": "REditorLiveBus",
+   "tech": [
+    "Unreal Engine",
+    "C++",
+    "Editor Tools"
+   ],
+   "description": "In-editor live bus system that syncs properties between different objects.",
+   "links": {}
+  },
+  {
    "name": "Roll&Kill",
    "tech": [
     "Unreal Engine",
@@ -200,6 +222,16 @@
     "youtube": "https://youtu.be/gpSlpr4Niwk",
     "github": "https://github.com/pishabh625/RollAndKill"
    }
+  },
+  {
+   "name": "Roll And Kill Duel",
+   "tech": [
+    "Unreal Engine",
+    "C++",
+    "Android"
+   ],
+   "description": "Duel-first mobile dice board game for Android built in Unreal Engine 5 (private repo).",
+   "links": {}
   },
   {
    "name": "Racing Game",
@@ -227,22 +259,25 @@
    }
   },
   {
-   "name": "REditorLiveBus",
+   "name": "Ae Popat",
    "tech": [
     "Unreal Engine",
-    "C++",
-    "Editor Tools"
+    "C#",
+    "C++"
    ],
-   "description": "In-editor live bus system that syncs properties between different objects.",
+   "description": "Private Unreal Engine 5 game project.",
    "links": {}
   },
   {
-   "name": "Ae Popat",
+   "name": "Cinematic Project",
    "tech": [
-    "C#"
+    "Unreal Engine",
+    "Sequencer"
    ],
-   "description": "Private C# game project.",
-   "links": {}
+   "description": "Cinematography exploration — camera work and visual storytelling with Sequencer.",
+   "links": {
+    "youtube": "https://youtu.be/dbvrbreKxKE"
+   }
   },
   {
    "name": "ObsidianRoll",
@@ -288,6 +323,19 @@
    "links": {}
   },
   {
+   "name": "FaceGuard",
+   "status": "Early prototype (open source)",
+   "tech": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose"
+   ],
+   "description": "Calculator-disguised Android app that closes social apps when a registered child's face is detected; on-device, offline, no network permission.",
+   "links": {
+    "github": "https://github.com/pishabh625/faceguard"
+   }
+  },
+  {
    "name": "MediLence",
    "tech": [
     "Flutter",
@@ -308,17 +356,6 @@
    "description": "Ad-free QR/barcode scanner with batch mode and history. 1K+ downloads, 4.9★.",
    "links": {
     "play": "https://play.google.com/store/apps/details?id=com.GenZ.QuickScanner"
-   }
-  },
-  {
-   "name": "Cinematic Project",
-   "tech": [
-    "Unreal Engine",
-    "Sequencer"
-   ],
-   "description": "Cinematography exploration — camera work and visual storytelling with Sequencer.",
-   "links": {
-    "youtube": "https://youtu.be/dbvrbreKxKE"
    }
   }
  ],
